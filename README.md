@@ -1,6 +1,9 @@
 # flutter_dynamic_icon
 
 A flutter plugin for dynamically changing app icon in mobile platform. Supports **iOS and Android** (IOS with version > `10.3`).
+
+Current fix by delaverdev contains kotlin_version update for last flutter & agp & gradle versions support.
+
 ## Known issues
 
 * Each android version will have different behavior, with Android 8 it may take a few seconds before we can notice the change
